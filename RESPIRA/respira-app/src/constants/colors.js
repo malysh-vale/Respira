@@ -1,0 +1,25 @@
+export const COLORS = {
+  deepOcean: '#1a3a52',
+  softSky: '#87CEEB',
+  warmSand: '#f5e6d3',
+  calmBlue: '#4a90d9',
+  softTeal: '#5fb3a3',
+  gentleGreen: '#7cb87c',
+  glowWhite: '#ffffff',
+  softGlow: 'rgba(255,255,255,0.3)',
+  textLight: '#ffffff',
+  textDark: '#2c3e50',
+  textMuted: 'rgba(255,255,255,0.7)',
+  background: '#0B1020',
+  backgroundSoft: '#121A2B',
+  card: '#182338',
+  primary: '#8AE3C5',
+  secondary: '#9CC9FF',
+  accent: '#D5B7FF',
+  text: '#F4F7FB',
+  muted: '#AEBFD8',
+  success: '#7EE0A5',
+  glow: 'rgba(138, 227, 197, 0.35)',
+};
+
+export const colors = COLORS;
